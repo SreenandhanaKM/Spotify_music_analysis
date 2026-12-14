@@ -21,13 +21,11 @@ Spotify Music Analysis is a data analysis project developed using Python, Pandas
 - Demo Login System
 
 ## 🛠️ Technologies Used
-
-- Python
 - Pandas
 - NumPy
 - Plotly
 - Streamlit
-- Visual Studio Code
+
 
 ## 📂 Project Structure
 
